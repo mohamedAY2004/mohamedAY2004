@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://portfolio-gamma-gules-21.vercel.app/Portfolio.html">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=20&amp;pause=1200&amp;color=FF703E&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=60&amp;lines=Backend+%26+AI%2FML+Engineer;Production+RAG+APIs+%2B+on-device+vision;ECPC+Champion+%2F+2x+ACPC+Finalist" alt="Animated introduction: Backend and AI/ML Engineer; production RAG APIs and on-device vision; ECPC 2026 National Champion and two-time ACPC Finalist" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=20&amp;pause=1200&amp;color=FF703E&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=60&amp;lines=Backend+%26+AI%2FML+Engineer;Production+RAG+APIs+%2B+on-device+vision;ECPC+Champion+%2F+ACPC+Silver+Medalist" alt="Animated introduction: Backend and AI/ML Engineer; production RAG APIs and on-device vision; ECPC 2026 National Champion and ACPC 2026 Silver Medalist" />
   </a>
 </p>
 
@@ -24,9 +24,10 @@
 
 I like building things that actually work, whether the answer is a deterministic algorithm or a learned model.
 
-I work across **backend engineering, AI/ML, and problem solving**: document retrieval, on-device computer vision, and the APIs that make them useful. I'm building **DocMind** and teaching AI at **Samsung Innovation Campus**.
+I work across **backend engineering, AI/ML, and problem solving**: document retrieval, on-device computer vision, and the APIs that make them useful. I'm building **DocMind**, and I taught AI as a facilitator at **Samsung Innovation Campus** from July to October 2026.
 
-**ECPC 2026 National Champion / 2x ACPC Finalist**
+**ECPC 2026 National Champion / ACPC 2026 Silver Medalist**<br>
+2x ACPC Finalist
 
 ## 02 / SELECTED WORK
 
